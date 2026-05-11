@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Interview Prep Tracker</title>
+  <desc id="desc">A modern interview preparation tracker dashboard preview.</desc>
+  <rect width="1200" height="630" fill="#f6f8fb"/>
+  <circle cx="1040" cy="60" r="260" fill="#dbeafe"/>
+  <rect x="100" y="85" width="1000" height="460" rx="24" fill="#ffffff" stroke="#dbe3ee" stroke-width="2"/>
+  <rect x="150" y="135" width="70" height="70" rx="16" fill="#2563eb"/>
+  <text x="185" y="180" fill="#ffffff" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700">IP</text>
+  <text x="250" y="166" fill="#172033" font-family="Arial, sans-serif" font-size="44" font-weight="800">Interview Prep Tracker</text>
+  <text x="250" y="208" fill="#64748b" font-family="Arial, sans-serif" font-size="24">Track subjects, questions, streaks, and readiness.</text>
+  <rect x="150" y="270" width="265" height="175" rx="14" fill="#eef3f8"/>
+  <rect x="468" y="270" width="265" height="175" rx="14" fill="#eef3f8"/>
+  <rect x="785" y="270" width="265" height="175" rx="14" fill="#eef3f8"/>
+  <text x="180" y="330" fill="#172033" font-family="Arial, sans-serif" font-size="30" font-weight="800">DSA</text>
+  <text x="498" y="330" fill="#172033" font-family="Arial, sans-serif" font-size="30" font-weight="800">Java</text>
+  <text x="815" y="330" fill="#172033" font-family="Arial, sans-serif" font-size="30" font-weight="800">SQL</text>
+  <rect x="180" y="380" width="190" height="14" rx="7" fill="#dbe3ee"/>
+  <rect x="180" y="380" width="135" height="14" rx="7" fill="#16a34a"/>
+  <rect x="498" y="380" width="190" height="14" rx="7" fill="#dbe3ee"/>
+  <rect x="498" y="380" width="105" height="14" rx="7" fill="#2563eb"/>
+  <rect x="815" y="380" width="190" height="14" rx="7" fill="#dbe3ee"/>
+  <rect x="815" y="380" width="150" height="14" rx="7" fill="#16a34a"/>
+</svg>

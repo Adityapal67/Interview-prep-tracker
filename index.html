@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A responsive interview preparation tracker for OOPS, DSA, DBMS, Operating Systems, Computer Networks, Aptitude, Java, Spring Boot, SQL, and HR questions.">
+  <meta name="theme-color" content="#2563eb">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:title" content="Interview Prep Tracker">
+  <meta property="og:description" content="Track interview subjects, question status, readiness score, streaks, and progress in one clean dashboard.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og-image.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Interview Prep Tracker">
+  <meta name="twitter:description" content="A clean dashboard to track interview preparation progress across core CS and HR topics.">
+  <meta name="twitter:image" content="assets/og-image.svg">
+  <title>Interview Prep Tracker</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.svg">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#/">
+        <span class="brand-mark">IP</span>
+        <span>
+          <strong>Interview Prep</strong>
+          <small>Tracker</small>
+        </span>
+      </a>
+
+      <nav class="top-actions" aria-label="Primary actions">
+        <button class="icon-button" id="themeToggle" type="button" aria-label="Toggle dark mode">
+          <span class="sun-icon">L</span>
+          <span class="moon-icon">D</span>
+        </button>
+      </nav>
+    </header>
+
+    <main id="app" class="main-content"></main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

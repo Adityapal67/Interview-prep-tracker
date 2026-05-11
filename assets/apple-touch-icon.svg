@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-labelledby="title">
+  <title id="title">Interview Prep Tracker</title>
+  <rect width="180" height="180" rx="40" fill="#2563eb"/>
+  <rect x="44" y="50" width="92" height="12" rx="6" fill="#ffffff"/>
+  <rect x="44" y="80" width="68" height="12" rx="6" fill="#ffffff"/>
+  <rect x="44" y="110" width="92" height="12" rx="6" fill="#ffffff"/>
+  <circle cx="133" cy="117" r="22" fill="#16a34a"/>
+  <path d="m123 117 7 7 15-19" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
